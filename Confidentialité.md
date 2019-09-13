@@ -1,2 +1,0 @@
-# Règles de confidentialité
-
