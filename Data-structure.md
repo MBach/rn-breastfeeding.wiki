@@ -1,3 +1,10 @@
+Data is synchronized to Google Cloud Platform only and only if:
+- Host user has created inputs
+- Has logged-in using his Google account
+- And has invited a trusted third party to visualize or edit the data
+
+Otherwise, data will remain on the smartphone
+
 # Cloud hosting
 
 Data is stored by using [Realtime Database](https://firebase.google.com/docs/database) from Firebase
@@ -46,8 +53,7 @@ where ```inputs``` is a big dataSet (converted back into an Array in the native 
 If this user has invited a trusted party, and this person has entered the right code, his data will look like this:
  ```json
 {
-  "host" : "YfqWa9MtCpMCG1dKZkZfLadrINP2",
-  "linked" : true
+  "linked" : "YfqWa9MtCpMCG1dKZkZfLadrINP2",
 }
  ```
 
